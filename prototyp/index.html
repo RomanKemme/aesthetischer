@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aesthetischer — Paul Tischer</title>
+  <meta name="description" content="Furniture, lighting and objects by Paul Tischer, Regensburg. Made from one material and as few parts as possible.">
+  <!-- Adobe Fonts (Neue Haas Grotesk) hier einbinden, sobald die Kit-ID da ist:
+  <link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css"> -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="work">
+
+<main>
+  <section class="hero">
+    <div class="grid meta">
+      <div class="meta-c"><span class="meta-l">Index</span><span class="meta-v">Objects 01—05</span></div>
+      <div class="meta-c"><span class="meta-l">Practice</span><span class="meta-v">Furniture, lighting, objects</span></div>
+      <div class="meta-c"><span class="meta-l">Based</span><span class="meta-v">Regensburg, DE</span></div>
+      <div class="meta-c"><span class="meta-l">Status</span><span class="meta-v"><span class="dot"></span>Open for commissions</span></div>
+    </div>
+
+    <div class="field-wrap" style="margin-top:clamp(20px,3vw,40px)">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <h1 class="sr">Aesthetischer — Paul Tischer</h1>
+    </div>
+
+    <div class="grid hero-foot inset">
+      <span class="readout" data-readout>Move across the sheet</span>
+      <span>Click to strike the sheet</span>
+      <span data-clock></span>
+    </div>
+  </section>
+
+  <section class="grid intro">
+    <span class="intro-l">(01) Approach</span>
+    <p class="intro-t reveal">Objects made from one material and as few parts as possible. Sheet aluminium, plywood, clay — <em>cut, bent, pressed.</em> The construction stays visible.</p>
+  </section>
+
+  <section class="grid feature reveal">
+    <figure>
+      <img src="../bilder/tisch3/tisch3-01-esstisch.jpg" alt="Tisch³ as dining table in a meadow">
+      <figcaption class="cap"><span>Fig. 01.0 — Tisch³, dining table configuration</span><span>Plywood, 2025</span></figcaption>
+    </figure>
+  </section>
+
+  <section id="index">
+    <div class="grid sec-hd">
+      <span class="sec-no">(02)</span>
+      <h2 class="sec-t">Index</h2>
+      <div class="sec-r">
+        <span class="view-toggle"><button data-view="list" aria-pressed="true">List</button> / <button data-view="grid" aria-pressed="false">Grid</button></span>
+        <span style="color:var(--muted)">05 Objects</span>
+      </div>
+    </div>
+    <div class="grid idx-head inset">
+      <span class="c-no">No.</span>
+      <span class="c-name">Object</span>
+      <span class="c-type">Type</span>
+      <span class="c-mat">Material</span>
+      <span class="c-year">Year</span>
+    </div>
+    <div class="grid idx-list-wrap"><div id="idx-list" class="idx-list" style="grid-column:1/13"></div></div>
+    <div id="idx-grid" class="idx-grid" hidden></div>
+  </section>
+
+  <section class="commission theme-dark">
+    <div class="grid sec-hd">
+      <span class="sec-no">(03)</span>
+      <h2 class="sec-t">Commissions</h2>
+      <div class="sec-r"><span style="color:var(--muted)">On request</span></div>
+    </div>
+    <div class="grid inset" style="border-top:1px solid var(--ink)">
+      <p class="com-t reveal">Nothing here is stock. Everything can be made.</p>
+    </div>
+    <div class="grid com-body">
+      <div class="com-text">
+        <p>Every object in the index can be produced on request — as shown, or adapted in size and finish.</p>
+        <p>Fill in a request slip. It goes straight to Paul by email; you get an answer with details and a quote.</p>
+      </div>
+      <div class="com-steps">
+        <span class="meta-l" style="padding-top:0">Process</span>
+        <div class="spec-r"><span>01 Request</span><span>/</span><span>Send the slip</span></div>
+        <div class="spec-r"><span>02 Reply</span><span>/</span><span>Details, material, quote</span></div>
+        <div class="spec-r"><span>03 Production</span><span>/</span><span>Made to order in Regensburg</span></div>
+        <div class="spec-r"><span>04 Handover</span><span>/</span><span>Pick-up or shipping</span></div>
+      </div>
+      <div class="com-cta"><button class="btn" data-open-slip><span>Open a request slip</span><span class="arr">↗</span></button></div>
+    </div>
+  </section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+<script src="js/field.js"></script>
+</body>
+</html>
